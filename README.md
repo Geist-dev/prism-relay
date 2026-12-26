@@ -6,6 +6,8 @@ An offline puzzle game about linked mirrors. Six original, exhaustively checked 
 ![Prism Relay, level one](docs/desktop.jpg)
 
 ## Play
+**[Play online — no installation](https://geist-dev.github.io/prism-relay/)**
+
 Download this repository or save `index.html`, then open the file in a modern browser. No installation, accounts, API keys, internet connection or third-party assets are needed.
 
 1. Click / tap A–G (or press those keys) to flip every mirror marked with that letter.
